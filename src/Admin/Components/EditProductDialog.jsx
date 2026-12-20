@@ -91,7 +91,7 @@ const EditProductDialog = ({
         // -----------------------------
 
         const response = await fetch(
-            `http://localhost:5000/v1/product/${product._id}`,
+             `${import.meta.env.VITE_API_URL}/v1/product/${product._id}`,
             {
                 method: "PUT",
 
@@ -134,7 +134,7 @@ const EditProductDialog = ({
             imageData.append("file", image);
 
             const imageResponse = await fetch(
-                `http://localhost:5000/v1/product/${product._id}`,
+                 `${import.meta.env.VITE_API_URL}/v1/product/${product._id}`,
                 {
                     method: "POST",
 

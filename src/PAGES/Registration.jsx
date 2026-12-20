@@ -32,7 +32,7 @@ const Registration = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    const response = await fetch(`http://localhost:5000/v1/registration`, {
+    const response = await fetch( `${import.meta.env.VITE_API_URL}/v1/registration`, {
       method: "POST",
       headers: {
         "Content-type": "application/json"

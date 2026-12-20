@@ -23,7 +23,7 @@ export const CartProvider = ({ children }) => {
 
         try {
             const response = await fetch(
-                "http://localhost:5000/v1/cart/all",
+                 `${import.meta.env.VITE_API_URL}/v1/cart/all`,
                 {
                     method: "GET",
                     headers: {
@@ -72,7 +72,7 @@ export const CartProvider = ({ children }) => {
 
         try {
             const response = await fetch(
-                "http://localhost:5000/v1/cart/add",
+                `${import.meta.env.VITE_API_URL}/v1/cart/add`,
                 {
                     method: "POST",
                     headers: {
@@ -116,7 +116,7 @@ export const CartProvider = ({ children }) => {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/v1/cart/update?action=${action}`,
+                 `${import.meta.env.VITE_API_URL}/v1/cart/update?action=${action}`,
                 {
                     method: "PUT",
                     headers: {
@@ -158,7 +158,7 @@ export const CartProvider = ({ children }) => {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/v1/cart/remove/${id}`,
+                `${import.meta.env.VITE_API_URL}/v1/cart/remove/${id}`,
                 {
                     method: "DELETE",
                     headers: {

@@ -47,7 +47,7 @@ const AdminHome = () => {
         try {
 
             const response = await fetch(
-                "http://localhost:5000/v1/order/admin/all",
+                `${import.meta.env.VITE_API_URL}/v1/order/admin/all`,
                 {
                     method: "GET",
                     headers: {
@@ -112,7 +112,7 @@ const AdminHome = () => {
         try {
 
             const response = await fetch(
-                "http://localhost:5000/v1/order/state",
+                 `${import.meta.env.VITE_API_URL}/v1/order/state`,
                 {
                     method: "GET",
                     headers: {

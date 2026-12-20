@@ -80,7 +80,7 @@ const AddProductDialog = ({ onClose, fetchProduct }) => {
 
             // Send data to backend
             const response = await fetch(
-                "http://localhost:5000/v1/product/new",
+               `${import.meta.env.VITE_API_URL}/v1/product/new`,
                 {
                     method: "POST",
 

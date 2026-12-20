@@ -23,7 +23,7 @@ const Order = () => {
         const fetchOrders = async () => {
             try {
                 const response = await fetch(
-                    "http://localhost:5000/v1/order/all",
+                     `${import.meta.env.VITE_API_URL}/v1/order/all`,
                     {
                         method: "GET",
                         headers: {

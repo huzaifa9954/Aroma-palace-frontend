@@ -29,7 +29,7 @@ const Payment = () => {
     async function fetchAddress() {
         try {
             const response = await fetch(
-                `http://localhost:5000/v1/address/${id}`,
+                 `${import.meta.env.VITE_API_URL}/v1/address/${id}`,
                 {
                     method: "GET",
                     headers: {
@@ -65,7 +65,7 @@ const Payment = () => {
                 setloading(true);
 
                 const response = await fetch(
-                    "http://localhost:5000/v1/order/new/cod",
+                     `${import.meta.env.VITE_API_URL}/v1/order/new/cod`,
                     {
                         method: "POST",
 

@@ -34,7 +34,7 @@ const AdminOrders = () => {
             }
 
             const response = await fetch(
-                "http://localhost:5000/v1/order/admin/all",
+                 `${import.meta.env.VITE_API_URL}/v1/order/admin/all`,
                 {
                     method: "GET",
                     headers: {
@@ -71,7 +71,7 @@ const AdminOrders = () => {
             const token = localStorage.getItem("token");
 
             const response = await fetch(
-                `http://localhost:5000/v1/order/${id}`,
+                `${import.meta.env.VITE_API_URL}/v1/order/${id}`,
                 {
                     method: "GET",
                     headers: {
@@ -110,7 +110,7 @@ const AdminOrders = () => {
             const token = localStorage.getItem("token");
 
             const response = await fetch(
-                `http://localhost:5000/v1/order/${id}`,
+                `${import.meta.env.VITE_API_URL}/v1/order/${id}`,
                 {
                     method: "POST",
                     headers: {

@@ -16,7 +16,7 @@ export const ProductProvider = ({ children }) => {
 
     async function fetchProduct() {
         try {
-            const response = await fetch(`http://localhost:5000/v1/product/all?search=${search}&category=${category}&brand=${brand}&sortByPrice=${price}`, {
+            const response = await fetch( `${import.meta.env.VITE_API_URL}/v1/product/all?search=${search}&category=${category}&brand=${brand}&sortByPrice=${price}`, {
                 method: "GET"
             })
             const data = await response.json()
@@ -40,7 +40,7 @@ export const ProductProvider = ({ children }) => {
 
     async function fetchProductId(id) {
         try {
-            const response = await fetch(`http://localhost:5000/v1/product/${id}`, {
+            const response = await fetch( `${import.meta.env.VITE_API_URL}/v1/product/${id}`, {
                 method: "GET"
             })
             const data = await response.json()

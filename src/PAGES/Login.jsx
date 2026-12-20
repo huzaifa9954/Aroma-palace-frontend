@@ -30,7 +30,7 @@ const Login = () => {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/v1/login`,
+                 `${import.meta.env.VITE_API_URL}/v1/login`,
                 {
                     method: "POST",
                     headers: {

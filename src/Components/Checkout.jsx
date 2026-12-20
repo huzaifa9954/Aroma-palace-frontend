@@ -26,7 +26,7 @@ const Checkout = () => {
     async function fetchAddress() {
         try {
             const response = await fetch(
-                "http://localhost:5000/v1/address/all",
+                 `${import.meta.env.VITE_API_URL}/v1/address/all`,
                 {
                     method: "GET",
                     headers: {
@@ -77,7 +77,7 @@ const Checkout = () => {
 
         try {
             const response = await fetch(
-                "http://localhost:5000/v1/address/add",
+                 `${import.meta.env.VITE_API_URL}/v1/address/add`,
                 {
                     method: "POST",
                     headers: {
@@ -117,7 +117,7 @@ const Checkout = () => {
     async function deleteAddress(id) {
         try {
             const response = await fetch(
-                `http://localhost:5000/v1/address/${id}`,
+                 `${import.meta.env.VITE_API_URL}/v1/address/${id}`,
                 {
                     method: "DELETE",
                     headers: {
